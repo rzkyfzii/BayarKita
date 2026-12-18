@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BayarKita - Pembayaran Digital</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-wallet"></i>
+            </div>
+            <span>Bayar<span class="brand-green">Kita.</span></span>
+        </div>
+
+        <div class="menu-label">MENU UTAMA</div>
+
+        <nav class="sidebar-menu">
+            <a href="#" class="menu-item active">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+                <span>Bayar Tagihan</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>Biaya Kuliah</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <span>Pulsa & Paket Data</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span>Riwayat Transaksi</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="help-card">
+                <i class="fa-solid fa-headset"></i>
+                <h4>Butuh Bantuan?</h4>
+                <p>Kami siap membantu transaksi Anda.</p>
+                <button>Bantuan</button>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">RK</div>
+                <div>
+                    <strong>Rizky</strong>
+                    <small>Pengguna BayarKita</small>
+                </div>
+                <i class="fa-solid fa-ellipsis"></i>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Dashboard</h2>
+                <p>Selamat datang kembali di BayarKita!</p>
+            </div>
+
+            <div class="topbar-right">
+                <div class="date">
+                    <i class="fa-regular fa-calendar"></i>
+                    <span id="currentDate">Memuat tanggal...</span>
+                </div>
+                <button class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                    <span></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- GREETING -->
+        <section class="greeting">
+            <div>
+                <h2>Halo, Rizky! <span>👋</span></h2>
+                <p>Kelola pembayaran dan kebutuhan digitalmu dengan mudah.</p>
+            </div>
+        </section>
+
+        <!-- BALANCE -->
+        <section class="balance-grid">
+
+            <div class="balance-card">
+                <div class="balance-top">
+                    <div>
+                        <span>Saldo Simulasi</span>
+                        <h1 id="balanceAmount">Rp5.000.000</h1>
+                    </div>
+                    <div class="balance-icon">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+                </div>
+
+                <div class="balance-bottom">
+                    <span><i class="fa-solid fa-circle-check"></i> Akun Aktif</span>
+                    <span>BayarKita Wallet</span>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon purple">
+                    <i class="fa-solid fa-receipt"></i>
+                </div>
+                <div>
+                    <span>Total Transaksi</span>
+                    <h2 id="totalTransactions">0</h2>
+                    <small>Transaksi tercatat</small>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon orange">
+                    <i class="fa-solid fa-hourglass-half"></i>
+                </div>
+                <div>
+                    <span>Menunggu Pembayaran</span>
+                    <h2 id="pendingTransactions">0</h2>
+                    <small>Transaksi tertunda</small>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SERVICES -->
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <h3>Layanan Kami</h3>
+                    <p>Pilih layanan yang ingin kamu gunakan</p>
+                </div>
+                <span class="view-all">Semua Layanan <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="service-icon green">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h4>Listrik PLN</h4>
+                    <p>Bayar tagihan listrik</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon blue">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+                    <h4>PDAM</h4>
+                    <p>Bayar tagihan air</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon purple">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                    <h4>Internet</h4>
+                    <p>Bayar internet bulanan</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon orange">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h4>Biaya Kuliah</h4>
+                    <p>Bayar cicilan semester</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon pink">
+                        <i class="fa-solid fa-ticket"></i>
+                    </div>
+                    <h4>Seminar</h4>
+                    <p>Bayar tiket seminar</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon cyan">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <h4>Pulsa & Data</h4>
+                    <p>Isi pulsa dan internet</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROMO -->
+        <section class="promo-banner">
+            <div>
+                <span class="promo-label">BAYARKITA SPECIAL</span>
+                <h2>Semua Pembayaran,<br>Satu Aplikasi.</h2>
+                <p>Lebih praktis, mudah, dan nyaman untuk kebutuhan harianmu.</p>
+            </div>
+            <div class="promo-art">
+                <i class="fa-solid fa-wallet"></i>
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+        </section>
+
+        <!-- TRANSACTION -->
+        <section class="section transaction-section">
+            <div class="section-heading">
+                <div>
+                    <h3>Transaksi Terbaru</h3>
+                    <p>Pantau aktivitas pembayaranmu</p>
+                </div>
+                <span class="view-all">Lihat Semua <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>LAYANAN</th>
+                            <th>ID PELANGGAN</th>
+                            <th>TANGGAL</th>
+                            <th>JUMLAH</th>
+                            <th>STATUS</th>
+                        </tr>
+                    </thead>
+                    <tbody id="recentTransactions">
+                        <tr>
+                            <td colspan="5" class="empty-data">
+                                Belum ada transaksi. Mulai pembayaran pertamamu!
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer>
+            © 2026 BayarKita. Aplikasi simulasi pembayaran digital.
+        </footer>
+
+    </main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/payment.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
